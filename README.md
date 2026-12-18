@@ -22,5 +22,5 @@ A low-cost Zero Trust gateway that checks every smart home device request agains
 
 ## Publication and patent
 
- - Sowmya H D, **Likhith S J**, Keerthana N M,"IoT Fort: A Real-Time Zero Trust Security System for Residential Automation", *IEEE ICISC 2025*. [DOI](https://doi.org/10.1109/ICISC65841.2025.11188994) "IoT Fort: A Real-Time Zero Trust Security System for Residential Automation", *IEEE ICISC 2025*. [DOI](https://doi.org/10.1109/ICISC65841.2025.11188994)
+ - Sowmya H D, **Likhith S J**, Keerthana N M, "IoT Fort: A Real-Time Zero Trust Security System for Residential Automation", *IEEE ICISC 2025*. [DOI](https://doi.org/10.1109/ICISC65841.2025.11188994)
 - Revive-Link, Indian patent application No. 202641020566, published March 2026 (co-applicant)
